@@ -1,25 +1,31 @@
 # FileRelay — Direct P2P File Transfer
 
-Browser-to-browser WebRTC file sharing with OPFS disk streaming, backpressure flow control, resumable downloads, SHA-256 verification, password protection, QR sharing, and same-network/nearby pairing.
+Browser-to-browser WebRTC file sharing with OPFS disk streaming, backpressure flow control, resumable downloads, SHA-256 verification, password protection, QR sharing, and nearby pairing.
 
-## Deploy on Netlify (Static — Zero Backend Needed)
-FileRelay automatically detects static hosting (when `/api/health` is absent) and switches to **Cloud P2P Signaling** via PeerJS (`0.peerjs.com`), client-side SVG QR generation, and `BroadcastChannel` local tab discovery.
+## Features
+- **Zero Cloud Storage:** Files stream directly between peers over DTLS-encrypted WebRTC DataChannels.
+- **No File Size Limit:** Chunks stream incrementally to disk via OPFS without filling RAM.
+- **Byte-Offset Resume:** Interrupted transfers resume from the exact byte saved on disk.
+- **SHA-256 Verification & Password Gate:** Optional password lock and automatic integrity checks.
 
-### Option 1: Netlify Drop (Drag & Drop)
-1. Unzip `filerelay-netlify-drop.zip` (or use the `public/` folder).
-2. Go to [app.netlify.com/drop](https://app.netlify.com/drop).
-3. Drag and drop the folder onto Netlify Drop — live in seconds! (`_redirects` is already included for `/s/*` and `/nearby` routes.)
+## Deploy on Cloudflare Pages (24/7 Free Static Hosting)
+FileRelay automatically detects static hosting (when `/api/health` is absent) and switches to Cloud P2P Signaling via PeerJS (`https://peerjs.com`), client-side SVG QR generation, and `BroadcastChannel` local discovery.
 
-### Option 2: Netlify Git / CLI Deploy
-1. Connect the repository to Netlify (or run `npx netlify-cli deploy --prod`).
-2. `netlify.toml` is already configured with `publish = "public"` and SPA redirects.
-   - Build command: *(leave empty — no build step needed)*
-   - Publish directory: `public`
+1. Connect this repository to **Cloudflare Pages**.
+2. Set **Framework preset** to `None`.
+3. Leave **Build command** empty.
+4. Set **Build output directory** to `public`.
+5. Click **Save and Deploy** (`_redirects` is already included inside `public/` for `/s/*` and `/nearby` routes).
 
 ## Self-Host Locally or with Docker (Optional)
 If you want your own self-hosted WebSocket signaling server (`/ws`) and LAN IP-based discovery:
+
 ```bash
 npm install
 npm start
 ```
-Then open `http://localhost:3000`. Optional env vars: `PORT`, `HOST`, `TURN_URL`, `TURN_USER`, `TURN_PASS`.
+
+Then open `http://localhost:3000`. Optional environment variables: `PORT`, `HOST`, `TURN_URL`, `TURN_USER`, `TURN_PASS`.
+
+---
+*Copyright © 2026 chinmaya0206. All rights reserved. Source code is viewable for reference only; copying, modifying, or redistributing is prohibited.*
