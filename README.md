@@ -1,31 +1,30 @@
-# FileRelay — Direct P2P File Transfer
+# FileRelay — Direct Peer-to-Peer File Transfer
 
-Browser-to-browser WebRTC file sharing with OPFS disk streaming, backpressure flow control, resumable downloads, SHA-256 verification, password protection, QR sharing, and nearby pairing.
+Share heavy files and text snippets directly from browser to browser at full speed—with **zero cloud uploads** and **no file size limits**.
 
-## Features
-- **Zero Cloud Storage:** Files stream directly between peers over DTLS-encrypted WebRTC DataChannels.
-- **No File Size Limit:** Chunks stream incrementally to disk via OPFS without filling RAM.
-- **Byte-Offset Resume:** Interrupted transfers resume from the exact byte saved on disk.
-- **SHA-256 Verification & Password Gate:** Optional password lock and automatic integrity checks.
-
-## Deploy on Cloudflare Pages (24/7 Free Static Hosting)
-FileRelay automatically detects static hosting (when `/api/health` is absent) and switches to Cloud P2P Signaling via PeerJS (`https://peerjs.com`), client-side SVG QR generation, and `BroadcastChannel` local discovery.
-
-1. Connect this repository to **Cloudflare Pages**.
-2. Set **Framework preset** to `None`.
-3. Leave **Build command** empty.
-4. Set **Build output directory** to `public`.
-5. Click **Save and Deploy** (`_redirects` is already included inside `public/` for `/s/*` and `/nearby` routes).
-
-## Self-Host Locally or with Docker (Optional)
-If you want your own self-hosted WebSocket signaling server (`/ws`) and LAN IP-based discovery:
-
-```bash
-npm install
-npm start
-```
-
-Then open `http://localhost:3000`. Optional environment variables: `PORT`, `HOST`, `TURN_URL`, `TURN_USER`, `TURN_PASS`.
+### 🌐 Live Website
+👉 **[Launch FileRelay](https://pages.dev)** *(Update this link with your exact `.pages.dev` URL after deploying)*
 
 ---
-*Copyright © 2026 chinmaya0206. All rights reserved. Source code is viewable for reference only; copying, modifying, or redistributing is prohibited.*
+
+## ✨ Key Features
+
+- **Unlimited File Size:** Stream multi-gigabyte files (`MP4`, `ZIP`, folders, etc.) directly to disk using the Origin Private File System (OPFS) without crashing your browser or filling RAM.
+- **Direct WebRTC Tunnel:** Files travel straight between sender and receiver over an encrypted peer-to-peer connection—nothing is ever stored on a server.
+- **Byte-Offset Resume:** If your connection drops or you pause a transfer, FileRelay tracks saved disk offsets and resumes right where it left off.
+- **End-to-End Encryption & Password Gate:** Mandatory DTLS encryption with optional password protection so only authorized recipients can unlock your files.
+- **SHA-256 Integrity Verification:** Automatically verifies file checksums on arrival to guarantee zero data corruption.
+- **Multiple Ways to Connect:** Share via a **6-character room code**, a **direct share link**, an instant **QR code**, or **4-digit local pairing** on the same network.
+- **Text & Code Snippet Sharing:** Paste and send text or code snippets peer-to-peer with one click.
+
+---
+
+## 🚀 How It Works
+
+1. **Select Files or Folders:** Drop your files, folders, or paste a text snippet on FileRelay.
+2. **Share Your Link or Code:** Send the generated link, 6-character code, or QR code to your recipient.
+3. **Stream Directly:** Keep your browser tab open while the file streams directly to the recipient's device at full network speed.
+
+---
+
+*Copyright © 2026 chinmaya0206. All rights reserved. This repository is public for viewing only—copying, modifying, or redistributing the source code is prohibited.*
