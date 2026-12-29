@@ -5,7 +5,7 @@
 Share heavy files and text snippets directly from browser to browser at full speed with **zero cloud uploads** and **no file size limits**.
 
 ### 🌐 Live Website
-👉 **[Launch FileRelay](https://filerelay.chinmaya-das.workers.dev)**
+👉 **[Launch FileRelay](https://filerelay.pages.dev/)**
 
 
 <img width="1268" height="734" alt="image" src="https://github.com/user-attachments/assets/9bf014c4-1f79-41ad-a0e2-4c2d78724c8f" />
@@ -43,7 +43,7 @@ Share heavy files and text snippets directly from browser to browser at full spe
 ## 🚀 How It Works
 
 1. **Drop Your Files or Folders**  
-   Open **[FileRelay]([https://workers.dev](https://filerelay.chinmaya-das.workers.dev))** and drag in any file, folder, or text snippet.
+   Open **[FileRelay](https://filerelay.pages.dev/)** and drag in any file, folder, or text snippet.
 2. **Share Your Code, Link, or QR**  
    Send the generated link or scan the QR code on your receiving device.
 3. **Watch It Stream at Full Speed**  
