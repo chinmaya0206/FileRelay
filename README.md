@@ -2,8 +2,7 @@
 
 # FileRelay — Direct Peer-to-Peer File Transfer
 
-Share heavy files and text snippets directly from browser to browser at full speed
-with **zero cloud uploads** and **no file size limits**.
+Share heavy files and text snippets directly from browser to browser at full speed with **zero cloud uploads** and **no file size limits**.
 
 ### 🌐 Live Website
 👉 **[Launch FileRelay](https://filerelay.chinmaya-das.workers.dev)**
@@ -57,6 +56,7 @@ with **zero cloud uploads** and **no file size limits**.
 ### ⭐ Like FileRelay? Star this repository to support the project!
 
 Built with ❤️ by **[Chinmaya Das](https://github.com)**
+
 
 
 *Copyright © 2026 Chinmaya Das. All rights reserved. This repository is public for viewing only—copying, modifying, or redistributing the source code is prohibited.*
