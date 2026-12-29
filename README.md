@@ -3,7 +3,7 @@
 Share heavy files and text snippets directly from browser to browser at full speed—with **zero cloud uploads** and **no file size limits**.
 
 ### 🌐 Live Website
-👉 **[Launch FileRelay](https://pages.dev)** *(Update this link with your exact `.pages.dev` URL after deploying)*
+👉 **[Launch FileRelay](https://filerelay.chinmaya-das.workers.dev)**
 
 ---
 
