@@ -34,7 +34,7 @@ Share heavy files and text snippets directly from browser to browser at full spe
 - **📡 4 Ways to Connect Instantly:**
   - **6-Character Room Code** (e.g., `A9X42K`)
   - **One-Click Share Link**
-  - **Instant QR Code** for mobile-to-PC transfers
+  - **Instant QR Code** for PC-to-mobile transfers
   - **4-Digit Local Pairing** for ultra-fast LAN transfers on the same Wi-Fi
 - **📋 Instant Text & Code Snippet Relay:** Share long code blocks, notes, or links across devices with one click.
 
@@ -56,6 +56,7 @@ Share heavy files and text snippets directly from browser to browser at full spe
 ### ⭐ Like FileRelay? Star this repository to support the project!
 
 Built with ❤️ by **[Chinmaya Das](https://github.com)**
+
 
 *Copyright © 2026 Chinmaya Das. All rights reserved. This repository is public for viewing only—copying, modifying, or redistributing the source code is prohibited.*
 
