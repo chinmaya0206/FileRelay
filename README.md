@@ -31,7 +31,7 @@ Share heavy files and text snippets directly from browser to browser at full spe
 - **🛡️ Military-Grade DTLS Encryption + Password Gate:** Every byte is encrypted in transit via WebRTC, with an optional custom password lock before anyone can unlock your transfer.
 - **✅ Automatic SHA-256 Checksum Verification:** Cryptographically verifies every file on arrival so you never get a corrupted download.
 - **📡 4 Ways to Connect Instantly:**
-  - **6-Character Room Code** (e.g., `A9X-42K`)
+  - **6-Character Room Code** (e.g., `A9X42K`)
   - **One-Click Share Link**
   - **Instant QR Code** for mobile-to-PC transfers
   - **4-Digit Local Pairing** for ultra-fast LAN transfers on the same Wi-Fi
